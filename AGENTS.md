@@ -5,7 +5,7 @@
 - Work within this workspace using original code and synthetic data. Keep secrets, customer records, and local configuration out of Git and logs.
 - Use zero-cost local tooling. Treat Azure as a reference architecture. Obtain approval before destructive operations or pushing to a remote.
 - Keep business logic independent of deployment providers. Introduce integrations and abstractions when an assigned requirement needs them.
-- Explain command purposes and file responsibilities in the engineering journal. Record actual results and blockers. Keep the master feature tracker current.
+- Follow the [feature documentation standard](docs/standards/feature-documentation.md) for every daily journal at `features/YYYY-MM-DD_feature.md`. Link each journal from the master PBI tracker in `features.md`.
 - Review staged changes, use Conventional Commits, and verify relevant tests, lint, and formatting before handoff.
 
 The scope and verification rules adapt the Karpathy-inspired guidance maintained by Multica.
