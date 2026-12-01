@@ -1,6 +1,6 @@
-# PortfolioIQ
+# Metric Atlas
 
-PortfolioIQ is a multi-tenant intelligence platform for financial and operational data. PIQ-001 establishes its engineering foundation.
+Metric Atlas is a multi-tenant intelligence platform for discovering, validating, and reporting financial and operational data. PIQ-001 establishes its engineering foundation.
 
 ## Local setup on Windows
 
